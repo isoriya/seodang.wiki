@@ -4,7 +4,7 @@
 
 1.컨텐츠 등록 (단일) 
 * URL : contents/registContents (POST)
-* PARAM : userSeq(int), contents(string)
+* PARAM : userSeq(int), contents(string), title(string)
 
 2.컨텐츠 조회 (단일)
 * URL : /getContents (GET)
