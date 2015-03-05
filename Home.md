@@ -23,7 +23,7 @@
 * URL : /getContentsList (GET)
 * PARAM : param : userSeq (int)
 * RESULT : {"resultCode": "200",
-    "contentsList": [
+    * "contentsList": [
         {
             "title": "데이고제목",
             "contentsSeq": 62,
