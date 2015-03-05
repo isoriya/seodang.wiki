@@ -22,40 +22,40 @@
 3.컨텐츠 리스트 조회
 * URL : /getContentsList (GET)
 * PARAM : param : userSeq (int)
-* RESULT : {"resultCode": "200",
-    * "contentsList": [
-        {
-            "title": "데이고제목",
-            "contentsSeq": 62,
-            "userSeq": 1
-        },
-        {
-            "title": "1asdfasdf",
-            "contentsSeq": 63,
-            "userSeq": 1
-        },
-        {
-            "title": "asdfasdf",
-            "contentsSeq": 64,
-            "userSeq": 1
-        },
-        {
-            "title": "테스트 제목입니다. ",
-            "contentsSeq": 65,
-            "userSeq": 1
-        },
-        {
-            "title": "테스트",
-            "contentsSeq": 66,
-            "userSeq": 1
-        },
-        {
-            "title": "제목입니다",
-            "contentsSeq": 68,
-            "userSeq": 1
-        }
-    ]
-}
+* RESULT : `{"resultCode": "200",`
+    `"contentsList": [`
+        `{`
+            `"title": "데이고제목",`
+            `"contentsSeq": 62,`
+            `"userSeq": 1`
+        `},`
+        `{`
+            `"title": "1asdfasdf",`
+            `"contentsSeq": 63,`
+            `"userSeq": 1`
+        `},`
+        `{`
+            `"title": "asdfasdf",`
+            `"contentsSeq": 64,`
+            `"userSeq": 1`
+        `},`
+        `{`
+            `"title": "테스트 제목입니다. ",`
+            `"contentsSeq": 65,`
+            `"userSeq": 1`
+        `},`
+        `{`
+            `"title": "테스트",`
+            `"contentsSeq": 66,`
+            `"userSeq": 1`
+        `},`
+        `{`
+            `"title": "제목입니다",`
+            `"contentsSeq": 68,`
+            `"userSeq": 1`
+        `}`
+    `]`
+`}`
 
 4.컨텐츠 수정 (단일)
 * URL : /modifyContents (POST)
